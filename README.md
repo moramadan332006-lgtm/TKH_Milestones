@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TKH Milestones – Student Grade Management System
 
 ## 1. Project Description
@@ -154,3 +155,6 @@ The project also provides practical experience in testing, documentation, versio
 **Project Name:** TKH Milestones  
 **Project Type:** Student Grade Management System  
 **Programming Language:** Python
+=======
+# TKH_Milestones
+>>>>>>> 3370a67dc85b40568d39e55dedf1905346f1c13d
